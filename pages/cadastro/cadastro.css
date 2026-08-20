@@ -1,0 +1,77 @@
+body {
+    background-color: rgb(236, 241, 245);
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: silver;
+    border: none;
+    border-radius: 12px;
+    padding: 5px;
+
+
+}
+
+.alto {
+    display: flex;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+
+
+
+
+}
+
+.color {
+    color: blue;
+}
+
+article {
+    margin: 7px;
+}
+
+input {
+    width: 340px;
+    height: 36px;
+
+    border-radius: 8px;
+    background-color: lightcya;
+}
+
+p {
+    margin: 2px;
+}
+
+button {
+    width: 150px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 36px;
+    background-color: cornflowerblue;
+    font-weight: 1100px;
+
+}
+#Voltar{
+    width: 150px;
+
+    cursor: pointer;
+    height: 36px;
+    font-weight: 1100px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+footer {
+    text-align: start;
+    font-weight: 500px;
+
+
+}

@@ -1,0 +1,135 @@
+body {
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+transition: all 0.3s ease;
+}
+
+header {
+    color: #164A8A;
+}
+main{
+    transition: all 0.3s ease;
+}
+
+input {
+    border-radius: 8px;
+    width: 250px;
+    height: 25px;
+}
+
+h4 {
+    color: #164A8A;
+}
+
+button {
+    border: none;
+    width: 89px;
+    height: 25px;
+    background-color: #164A8A;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+
+}
+
+
+@media(min-width: 480px) {
+    body {
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: all 0.3s ease;
+    }
+
+
+    
+
+    main {
+        transition: all 0.3s ease;
+        display: flex;
+        background-color: beige;
+        flex-direction: column;
+        align-items: center;
+        width: 60%;
+      
+
+    }
+    footer{
+        display: flex;
+        justify-content: center;
+        background-color: beige;
+        width: 60%;
+    }
+
+    input {
+        border-radius: 8px;
+        width: 250px;
+        height: 25px;
+    }
+
+    h4 {
+        color: #164A8A;
+    }
+
+    button {
+        border: none;
+        width: 89px;
+        height: 25px;
+        background-color: #164A8A;
+        color: white;
+        cursor: pointer;
+        margin: 5px;
+
+    }
+}
+
+@media(min-width: 767px) {
+    body {
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    
+
+    main {
+        display: flex;
+        background-color: silver;
+        flex-direction: column;
+        align-items: center;
+      width: 55%;
+
+    }
+    footer{
+        transition: all 0.3s ease;
+        display: flex;
+        justify-content: center;
+        background-color: silver;
+        width: 55%;
+    }
+
+    input {
+        border-radius: 8px;
+        width: 250px;
+        height: 25px;
+    }
+
+    h4 {
+        color: #164A8A;
+    }
+
+    button {
+        border: none;
+        width: 89px;
+        height: 25px;
+        background-color: #164A8A;
+        color: white;
+        cursor: pointer;
+        margin: 5px;
+        }
+        }

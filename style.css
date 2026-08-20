@@ -1,0 +1,169 @@
+ body{
+    background-color: hwb(206 93% 5%);
+    font-size: 0.9rem;
+   
+    
+}
+
+header {
+    display: flex;
+    background-color: lightblue;
+    justify-content: center;
+    border-radius: 8px;
+transition: all 0.3s ease;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    background-color: lightcyan;
+    padding: 4px;
+    border-radius: 8px;
+    font-weight: 500px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+} 
+
+
+
+    
+
+.titulo-0 {
+    display: flex;
+    justify-content: center;
+    color: tomato;
+    transition: all 0.3s ease;
+
+}
+
+
+
+
+
+footer{
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+}
+@media(min-width: 480px ){
+
+
+
+body {
+    background-color: hwb(250 90% 8%);
+}
+
+header {
+    display: flex;
+    background-color: rgb(238, 247, 215);
+    justify-content: center;
+    border-radius: 8px;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    background-color: rgb(238, 247, 215);
+    padding: 4px;
+    border-radius: 8px;
+    font-weight: 500px;
+    cursor: pointer;
+
+}
+
+
+
+    
+
+.titulo-0 {
+    display: flex;
+    justify-content: center;
+    color: tomato;
+
+}
+
+
+footer{
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+   
+} 
+ }
+
+@media( min-width: 767px) { 
+ 
+ 
+ body {
+    background-color: hwb(0 98% 1%);
+}
+
+header {
+    display: flex;
+    background-color: lightblue;
+    justify-content: center;
+    border-radius: 8px;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+
+    background-color: lightcyan;
+    padding: 4px;
+    border-radius: 8px;
+    font-weight: 500px;
+    cursor: pointer;
+
+}
+
+
+
+
+    section{
+    transition: all 0.3s ease;
+
+    }
+
+.titulo-0 {
+    display: flex;
+    justify-content: center;
+    color: tomato;
+    transition: all 0.3s ease;
+
+}
+
+.section-1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.section-2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.section-3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.formato-texto{
+    width: 1000px;
+}
+footer{
+   display: flex;
+   flex-direction: column;
+    align-items: center;
+   
+} 
+}
